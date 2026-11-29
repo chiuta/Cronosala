@@ -1,5 +1,9 @@
 # Changelog
 
+## 3.2.4 — 2026-11-29
+
+- Nou: „Progres pe exerciții” în Istoric — grafic SVG local (greutatea maximă sau volumul pe zi, ultimele 60 de zile cu serii) pentru exercițiul ales, cu tabel echivalent pentru cititoarele de ecran. Se calculează doar din jurnalul din acest browser; nimic nu e trimis. Textele noi în toate cele 8 limbi (cele neromâne, asistate de AI). Export CSV exista deja („CSV greutăți”, „CSV sesiuni”). Test nou: `tests/progress.test.mjs` (date sintetice).
+
 ## 3.2.3 — 2026-11-20
 
 - fff-kit 1.8.1: când `localStorage`/`sessionStorage` aruncă sau lipsesc (cookie-uri și date de site blocate, WebView fără stocare, `<iframe sandbox>`), kitul pune în loc o stocare în memorie, iar pagina pornește în loc să se oprească; datele nu se păstrează după închiderea paginii
