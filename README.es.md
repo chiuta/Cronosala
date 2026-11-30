@@ -6,7 +6,7 @@ Temporizadores y diario de entrenamiento para el gimnasio, en un solo archivo HT
 
 **[Abrir la aplicación →](https://cronosala.chiuta.ro/)**
 
-_Versión: 3.2.3 · Última actualización: 2026-11-20_
+_Versión: 3.2.4 · Última actualización: 2026-11-30_
 
 ## Funciones
 
