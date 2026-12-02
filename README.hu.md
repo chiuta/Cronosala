@@ -34,4 +34,4 @@ Ha hasznos, [meghívhatsz egy kávéra](https://buymeacoffee.com/echo.of.the.str
 
 ## Licenc
 
-MIT © Alexandru-Ionuț Chiuță (Alexio)
+Apache-2.0 © Alexandru-Ionuț Chiuță (Alexio)

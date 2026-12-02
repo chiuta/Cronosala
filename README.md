@@ -34,4 +34,4 @@ If this is useful, you can [buy me a coffee](https://buymeacoffee.com/echo.of.th
 
 ## License
 
-MIT © Alexandru-Ionuț Chiuță (Alexio)
+Apache-2.0 © Alexandru-Ionuț Chiuță (Alexio)

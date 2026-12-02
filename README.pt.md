@@ -34,4 +34,4 @@ Se for útil, podes [oferecer-me um café](https://buymeacoffee.com/echo.of.the.
 
 ## Licença
 
-MIT © Alexandru-Ionuț Chiuță (Alexio)
+Apache-2.0 © Alexandru-Ionuț Chiuță (Alexio)

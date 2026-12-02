@@ -34,4 +34,4 @@ Si cela vous est utile, vous pouvez [m’offrir un café](https://buymeacoffee.c
 
 ## Licence
 
-MIT © Alexandru-Ionuț Chiuță (Alexio)
+Apache-2.0 © Alexandru-Ionuț Chiuță (Alexio)

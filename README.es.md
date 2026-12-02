@@ -34,4 +34,4 @@ Si te resulta útil, puedes [invitarme a un café](https://buymeacoffee.com/echo
 
 ## Licencia
 
-MIT © Alexandru-Ionuț Chiuță (Alexio)
+Apache-2.0 © Alexandru-Ionuț Chiuță (Alexio)
