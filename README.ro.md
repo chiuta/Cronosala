@@ -61,4 +61,4 @@ Dacă îți e de folos, poți [să-mi oferi o cafea](https://buymeacoffee.com/ec
 
 ## Licență
 
-[MIT © Alexandru-Ionuț Chiuță (Alexio)
+[Apache-2.0 © Alexandru-Ionuț Chiuță (Alexio)
