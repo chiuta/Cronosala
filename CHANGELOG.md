@@ -1,5 +1,11 @@
 # Changelog
 
+## 3.2.5 — 2026-12-13
+
+- Reparat: scriptul principal era blocat de propriul CSP (hash SHA-256 rămas în urmă după relicențierea Apache-2.0), iar aplicația nu mai pornea; hash-ul a fost recalculat.
+- CI: permisiuni minime (`contents: read`), acțiuni fixate pe SHA.
+- SEO: `canonical`, Open Graph, Twitter Card, JSON-LD `WebApplication`, `robots.txt` și `sitemap.xml`, `meta referrer`.
+
 ## 3.2.4 — 2026-11-30
 
 fff-kit 1.8.2 + fff-texturi 1.2.0: bara de distribuire strânsă implicit pe orice ecran; «Buy Me a Coffee» apare după câteva minute de utilizare activă, fără să acopere alte elemente; contrast garantat (WCAG) pentru textul de pe texturile fractale.

@@ -6,7 +6,7 @@ Timers and a workout log for the gym, in a single offline HTML file, without tra
 
 **[Open the app →](https://cronosala.chiuta.ro/)**
 
-_Version: 3.2.4 · Last updated: 2026-11-30_
+_Version: 3.2.5 · Last updated: 2026-12-13_
 
 ## Features
 

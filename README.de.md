@@ -6,7 +6,7 @@ Timer und Trainingstagebuch fürs Fitnessstudio, in einer einzigen Offline-HTML-
 
 **[App öffnen →](https://cronosala.chiuta.ro/)**
 
-_Version: 3.2.4 · Zuletzt aktualisiert: 2026-11-30_
+_Version: 3.2.5 · Zuletzt aktualisiert: 2026-12-13_
 
 ## Funktionen
 

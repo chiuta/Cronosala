@@ -2,8 +2,8 @@
   "schema": 1,
   "slug": "cronosala",
   "name": "CRONOSALA — cronometre pentru sală",
-  "version": "3.2.4",
-  "updated": "2026-11-30",
+  "version": "3.2.5",
+  "updated": "2026-12-13",
   "description": "CRONOSALA — cronometre pentru sală: pauze, HIIT, Tabata, EMOM, AMRAP, circuit, tempo, metronom. Un singur fișier, offline, fără urmărire.",
   "egress": [],
   "permissions": [
@@ -19,8 +19,8 @@
     "cronosala.",
     "cronosala.lang"
   ],
-  "sizeBytes": 730169,
-  "sha256": "c77eb0f874b880f5ccc948ed75257edaa86732205893fb2fb94c4511e0cb30ad",
+  "sizeBytes": 731879,
+  "sha256": "a3890b67cc05967811f7f8b6b4f3d7b89a0b0a63c4f50c58a72d4ce050138fa4",
   "csp": {
     "present": true,
     "directives": {

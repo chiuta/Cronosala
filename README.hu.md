@@ -6,7 +6,7 @@ Időzítők és edzésnapló az edzőterembe, egyetlen offline HTML-fájlban, k�
 
 **[Az alkalmazás megnyitása →](https://cronosala.chiuta.ro/)**
 
-_Verzió: 3.2.4 · Utolsó frissítés: 2026-11-30_
+_Verzió: 3.2.5 · Utolsó frissítés: 2026-12-13_
 
 ## Funkciók
 
