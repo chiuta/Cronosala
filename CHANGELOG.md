@@ -1,5 +1,11 @@
 # Changelog
 
+## Nelansat (claude/improve-2026-12)
+
+- Istoric: se desenează câte 60 de rânduri, cu butonul „Arată mai multe” (istoric lung, listă fluidă); text nou tradus în toate cele 7 limbi.
+- Import de date: totul-sau-nimic — dacă stocarea eșuează la mijloc (spațiu insuficient), datele de dinainte sunt restabilite, nu pierdute.
+- Test nou: `tests/improve.test.mjs`.
+
 ## 3.2.5 — 2026-12-13
 
 - Reparat: scriptul principal era blocat de propriul CSP (hash SHA-256 rămas în urmă după relicențierea Apache-2.0), iar aplicația nu mai pornea; hash-ul a fost recalculat.
