@@ -2,7 +2,7 @@
   "schema": 1,
   "slug": "cronosala",
   "name": "CRONOSALA — cronometre pentru sală",
-  "version": "3.2.5",
+  "version": "3.2.6",
   "updated": "2026-12-13",
   "description": "CRONOSALA — cronometre pentru sală: pauze, HIIT, Tabata, EMOM, AMRAP, circuit, tempo, metronom. Un singur fișier, offline, fără urmărire.",
   "egress": [],
@@ -19,22 +19,23 @@
     "cronosala.",
     "cronosala.lang"
   ],
-  "sizeBytes": 731879,
-  "sha256": "a3890b67cc05967811f7f8b6b4f3d7b89a0b0a63c4f50c58a72d4ce050138fa4",
+  "sizeBytes": 732260,
+  "sha256": "6ced7caa9783a2bedca1c2a911e18b7628050ef7eafe83e1e535593195d4a1c8",
   "csp": {
     "present": true,
     "directives": {
       "default-src": "'none'",
       "style-src": "'unsafe-inline'",
-      "script-src": "sha256×5",
-      "img-src": "data: blob:",
+      "script-src": "sha256×6",
+      "img-src": "'self' data: blob:",
       "media-src": "blob: data:",
-      "worker-src": "blob:",
+      "worker-src": "blob: 'self'",
       "child-src": "blob:",
       "connect-src": "'none'",
       "base-uri": "'none'",
       "form-action": "'none'",
-      "upgrade-insecure-requests": "''"
+      "upgrade-insecure-requests": "''",
+      "manifest-src": "'self'"
     },
     "scriptInline": "hash",
     "connect": "'none'"
@@ -53,8 +54,8 @@
       "de"
     ],
     "pwa": {
-      "manifest": false,
-      "serviceWorker": false
+      "manifest": true,
+      "serviceWorker": true
     },
     "modules": [
       "core",

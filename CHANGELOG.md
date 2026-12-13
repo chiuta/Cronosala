@@ -1,5 +1,9 @@
 # Changelog
 
+## 3.2.6 — 2026-12-13
+
+- PWA: adăugate `manifest.webmanifest`, legătura din `index.html`, `sw.js` (învelișul aplicației se păstrează în memorie; funcționează offline după prima încărcare) și înregistrarea lui; CSP extins cu `manifest-src 'self'`, `worker-src 'self'` și hash-ul scriptului de înregistrare. Pictograma `icon.svg` este extrasă din pictograma SVG deja existentă în pagină (nu e una nouă); lipsesc pictogramele PNG 192/512, deci instalarea pe unele platforme (în special iOS) poate folosi o captură a paginii.
+
 ## 3.2.5 — 2026-12-13
 
 - Reparat: scriptul principal era blocat de propriul CSP (hash SHA-256 rămas în urmă după relicențierea Apache-2.0), iar aplicația nu mai pornea; hash-ul a fost recalculat.
