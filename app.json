@@ -11,6 +11,7 @@
     "Notification",
     "speechSynthesis",
     "clipboard",
+    "serviceWorker",
     "localStorage",
     "WebGL",
     "Worker"
@@ -19,8 +20,8 @@
     "cronosala.",
     "cronosala.lang"
   ],
-  "sizeBytes": 732260,
-  "sha256": "6ced7caa9783a2bedca1c2a911e18b7628050ef7eafe83e1e535593195d4a1c8",
+  "sizeBytes": 761867,
+  "sha256": "ce9a52b5cdfbfac9b91ab5988cc7ad72cdde77fd157dbc07202c1d221617a244",
   "csp": {
     "present": true,
     "directives": {
@@ -34,8 +35,8 @@
       "connect-src": "'none'",
       "base-uri": "'none'",
       "form-action": "'none'",
-      "upgrade-insecure-requests": "''",
-      "manifest-src": "'self'"
+      "manifest-src": "'self'",
+      "upgrade-insecure-requests": "''"
     },
     "scriptInline": "hash",
     "connect": "'none'"
@@ -65,11 +66,12 @@
       "a11y",
       "share",
       "label",
+      "quality",
       "bundle"
     ]
   },
   "kit": {
-    "version": "1.8.2",
+    "version": "1.8.3",
     "modules": [
       "core",
       "store",
@@ -78,8 +80,20 @@
       "a11y",
       "share",
       "label",
+      "quality",
       "bundle"
     ]
   },
-  "selfSerializing": false
+  "selfSerializing": false,
+  "quality": {
+    "scores": {
+      "perf": 72,
+      "a11y": 100,
+      "bp": 100,
+      "seo": 92
+    },
+    "date": "2026-12-18",
+    "tool": "Lighthouse 12.8.2",
+    "note": "emulare mobil, rețea 4G încetinită, server local fără compresie"
+  }
 }
