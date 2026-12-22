@@ -20,14 +20,14 @@
     "cronosala.",
     "cronosala.lang"
   ],
-  "sizeBytes": 764803,
-  "sha256": "d4d7c0ffe33b59c235b37e36c3af2c6bdca766db0cb2d6875a08b98ce9985eb7",
+  "sizeBytes": 767241,
+  "sha256": "56a2697e7add78921e13a2f9644407f73af34c5a2f72a0563efc186f93906ad3",
   "csp": {
     "present": true,
     "directives": {
       "default-src": "'none'",
       "style-src": "'unsafe-inline'",
-      "script-src": "sha256×6",
+      "script-src": "sha256×7",
       "img-src": "'self' data: blob:",
       "media-src": "blob: data:",
       "worker-src": "blob: 'self'",
